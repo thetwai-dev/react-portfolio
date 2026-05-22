@@ -1,0 +1,25 @@
+{
+  "files": {
+    "main.css": "/react-portfolio/static/css/main.b79f8fc0.css",
+    "main.js": "/react-portfolio/static/js/main.531cff75.js",
+    "static/js/453.b05d8aa5.chunk.js": "/react-portfolio/static/js/453.b05d8aa5.chunk.js",
+    "static/media/searchRecommender.jpg": "/react-portfolio/static/media/searchRecommender.4084694179b19bba2329.jpg",
+    "static/media/sudoku.jpg": "/react-portfolio/static/media/sudoku.a8e665ffb500f543a831.jpg",
+    "static/media/bg-light.png": "/react-portfolio/static/media/bg-light.bac0efb485244a522981.png",
+    "static/media/bg-dark.png": "/react-portfolio/static/media/bg-dark.f420c6b8458af72de935.png",
+    "static/media/ChatPlatform.jpg": "/react-portfolio/static/media/ChatPlatform.1ee80989bec4fb1cec82.jpg",
+    "static/media/fairShare.png": "/react-portfolio/static/media/fairShare.466ac30cabfe2e5ed64f.png",
+    "static/media/pizzaParlor.png": "/react-portfolio/static/media/pizzaParlor.eb10df4c00f59983eb6a.png",
+    "static/media/lopezFarmMap.png": "/react-portfolio/static/media/lopezFarmMap.bff0af56657ccbe46435.png",
+    "static/media/seaTemperature.png": "/react-portfolio/static/media/seaTemperature.996e6fc1386d8ab6fc75.png",
+    "static/media/professional_selfie.jpg": "/react-portfolio/static/media/professional_selfie.39c0127bd6b447147a0e.jpg",
+    "index.html": "/react-portfolio/index.html",
+    "main.b79f8fc0.css.map": "/react-portfolio/static/css/main.b79f8fc0.css.map",
+    "main.531cff75.js.map": "/react-portfolio/static/js/main.531cff75.js.map",
+    "453.b05d8aa5.chunk.js.map": "/react-portfolio/static/js/453.b05d8aa5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b79f8fc0.css",
+    "static/js/main.531cff75.js"
+  ]
+}
